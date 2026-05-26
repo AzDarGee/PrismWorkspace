@@ -1,0 +1,6 @@
+{
+  "name": "Realtime Markdown Editor",
+  "description": "An offline-first, end-to-end encrypted markdown editor with side-by-side preview, integrated Mermaid diagramming, version control, tag sorting, and AI-powered grammar checking and autocompletion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
